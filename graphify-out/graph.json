@@ -1,0 +1,699 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {
+    "hyperedges": [
+      {
+        "id": "kanban_api_endpoints",
+        "label": "Kanban API Endpoints",
+        "nodes": [
+          "server_get_api_cards",
+          "server_post_api_cards",
+          "server_delete_api_cards",
+          "server_patch_api_cards_move"
+        ],
+        "relation": "form",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0,
+        "source_file": "server.js"
+      },
+      {
+        "id": "kanban_api_tests",
+        "label": "Kanban API Tests",
+        "nodes": [
+          "test_cards_test_get_api_cards",
+          "test_cards_test_post_api_cards",
+          "test_cards_test_patch_api_cards_move"
+        ],
+        "relation": "implement",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0,
+        "source_file": "test/cards.test.js"
+      },
+      {
+        "id": "kanban_frontend_actions",
+        "label": "Kanban Frontend Actions",
+        "nodes": [
+          "public_index_load",
+          "public_index_addcard",
+          "public_index_del",
+          "public_index_move"
+        ],
+        "relation": "participate_in",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0,
+        "source_file": "public/index.html"
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "package",
+      "community": 0,
+      "norm_label": "package.json"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "_origin": "ast",
+      "id": "package_name",
+      "community": 0,
+      "norm_label": "name"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "package_version",
+      "community": 0,
+      "norm_label": "version"
+    },
+    {
+      "label": "type",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "package_type",
+      "community": 0,
+      "norm_label": "type"
+    },
+    {
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "package_scripts",
+      "community": 0,
+      "norm_label": "scripts"
+    },
+    {
+      "label": "dev",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "package_scripts_dev",
+      "community": 0,
+      "norm_label": "dev"
+    },
+    {
+      "label": "test",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "package_scripts_test",
+      "community": 0,
+      "norm_label": "test"
+    },
+    {
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "package_dependencies",
+      "community": 0,
+      "norm_label": "dependencies"
+    },
+    {
+      "label": "express",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "package_dependencies_express",
+      "community": 0,
+      "norm_label": "express"
+    },
+    {
+      "label": "server.js",
+      "file_type": "code",
+      "source_file": "server.js",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "server",
+      "community": 1,
+      "norm_label": "server.js"
+    },
+    {
+      "label": "app",
+      "file_type": "code",
+      "source_file": "server.js",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "server_app",
+      "community": 1,
+      "norm_label": "app"
+    },
+    {
+      "label": "cards",
+      "file_type": "code",
+      "source_file": "server.js",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "server_cards",
+      "community": 1,
+      "norm_label": "cards"
+    },
+    {
+      "label": "cards.test.js",
+      "file_type": "code",
+      "source_file": "test/cards.test.js",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "test_cards_test",
+      "community": 4,
+      "norm_label": "cards.test.js"
+    },
+    {
+      "label": "GET /api/cards",
+      "file_type": "code",
+      "source_file": "server.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "server_get_api_cards",
+      "community": 1,
+      "norm_label": "get /api/cards"
+    },
+    {
+      "label": "POST /api/cards",
+      "file_type": "code",
+      "source_file": "server.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "server_post_api_cards",
+      "community": 3,
+      "norm_label": "post /api/cards"
+    },
+    {
+      "label": "DELETE /api/cards/:id",
+      "file_type": "code",
+      "source_file": "server.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "server_delete_api_cards",
+      "community": 1,
+      "norm_label": "delete /api/cards/:id"
+    },
+    {
+      "label": "PATCH /api/cards/:id/move",
+      "file_type": "code",
+      "source_file": "server.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "This endpoint is intentionally left unimplemented in server.js as a Test-Driven Development (TDD) target for Session 2 of the workshop.",
+      "id": "server_patch_api_cards_move",
+      "community": 2,
+      "norm_label": "patch /api/cards/:id/move"
+    },
+    {
+      "label": "Test: GET /api/cards",
+      "file_type": "code",
+      "source_file": "test/cards.test.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "test_cards_test_get_api_cards",
+      "community": 1,
+      "norm_label": "test: get /api/cards"
+    },
+    {
+      "label": "Test: POST /api/cards",
+      "file_type": "code",
+      "source_file": "test/cards.test.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "test_cards_test_post_api_cards",
+      "community": 3,
+      "norm_label": "test: post /api/cards"
+    },
+    {
+      "label": "Test: PATCH /api/cards/:id/move",
+      "file_type": "code",
+      "source_file": "test/cards.test.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "test_cards_test_patch_api_cards_move",
+      "community": 2,
+      "norm_label": "test: patch /api/cards/:id/move"
+    },
+    {
+      "label": "load()",
+      "file_type": "code",
+      "source_file": "public/index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "public_index_load",
+      "community": 1,
+      "norm_label": "load()"
+    },
+    {
+      "label": "render()",
+      "file_type": "code",
+      "source_file": "public/index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "public_index_render",
+      "community": 1,
+      "norm_label": "render()"
+    },
+    {
+      "label": "addCard()",
+      "file_type": "code",
+      "source_file": "public/index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "public_index_addcard",
+      "community": 3,
+      "norm_label": "addcard()"
+    },
+    {
+      "label": "del()",
+      "file_type": "code",
+      "source_file": "public/index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "public_index_del",
+      "community": 1,
+      "norm_label": "del()"
+    },
+    {
+      "label": "move()",
+      "file_type": "code",
+      "source_file": "public/index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "public_index_move",
+      "community": 2,
+      "norm_label": "move()"
+    },
+    {
+      "label": "Workshop Lab Deliverables",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_workshop_lab_deliverables",
+      "community": 2,
+      "norm_label": "workshop lab deliverables"
+    },
+    {
+      "label": "Workshop: From Vibe Coding to Agentic Engineering",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_vibe_coding_to_agentic_engineering_workshop",
+      "community": 2,
+      "norm_label": "workshop: from vibe coding to agentic engineering"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_dependencies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_scripts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_version",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_dev",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_test",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_express",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "server",
+      "target": "server_app",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "server.js",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "server",
+      "target": "server_cards",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "server.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "server_delete_api_cards",
+      "target": "server_cards"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "server.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "server_get_api_cards",
+      "target": "server_cards"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "server.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "server_post_api_cards",
+      "target": "server_cards"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "public/index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "public_index_load",
+      "target": "server_get_api_cards"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "test/cards.test.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "test_cards_test_get_api_cards",
+      "target": "server_get_api_cards"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "public/index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "public_index_addcard",
+      "target": "server_post_api_cards"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "test/cards.test.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "test_cards_test_post_api_cards",
+      "target": "server_post_api_cards"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "public/index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "public_index_del",
+      "target": "server_delete_api_cards"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "public/index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "public_index_move",
+      "target": "server_patch_api_cards_move"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "readme_workshop_lab_deliverables",
+      "target": "server_patch_api_cards_move"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "test/cards.test.js",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "test_cards_test_patch_api_cards_move",
+      "target": "server_patch_api_cards_move"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "public/index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "public_index_addcard",
+      "target": "test_cards_test_post_api_cards"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "public/index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "public_index_move",
+      "target": "test_cards_test_patch_api_cards_move"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "readme_workshop_lab_deliverables",
+      "target": "test_cards_test_patch_api_cards_move"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "public/index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "public_index_addcard",
+      "target": "public_index_load"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "public/index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "public_index_del",
+      "target": "public_index_load"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "public/index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "public_index_load",
+      "target": "public_index_render"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "public/index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "public_index_move",
+      "target": "public_index_load"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "readme_vibe_coding_to_agentic_engineering_workshop",
+      "target": "readme_workshop_lab_deliverables"
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "kanban_api_endpoints",
+      "label": "Kanban API Endpoints",
+      "nodes": [
+        "server_get_api_cards",
+        "server_post_api_cards",
+        "server_delete_api_cards",
+        "server_patch_api_cards_move"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "server.js"
+    },
+    {
+      "id": "kanban_api_tests",
+      "label": "Kanban API Tests",
+      "nodes": [
+        "test_cards_test_get_api_cards",
+        "test_cards_test_post_api_cards",
+        "test_cards_test_patch_api_cards_move"
+      ],
+      "relation": "implement",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "test/cards.test.js"
+    },
+    {
+      "id": "kanban_frontend_actions",
+      "label": "Kanban Frontend Actions",
+      "nodes": [
+        "public_index_load",
+        "public_index_addcard",
+        "public_index_del",
+        "public_index_move"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "public/index.html"
+    }
+  ]
+}
